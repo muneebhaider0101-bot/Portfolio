@@ -1,0 +1,140 @@
+/*
+ * Student's Notes: This is my portfolio website stylesheet!
+ * Let's make it look good. (Black & Gold Theme)
+*/
+
+/* --- Global Styles & Base --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Main Background: Very Dark Gray */
+    color: #EEEEEE; /* Main Text: Off-white */
+    line-height: 1.6;
+}
+
+/* --- Header & Intro Section --- */
+.intro-container {
+    background-color: #1E1E1E; /* Card Background: Lighter Dark */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 2rem auto; 
+    padding: 2rem 2.5rem;
+    text-align: center;
+}
+
+.intro-container h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2.75rem;
+    color: #DAA520; /* Accent: Gold */
+}
+
+.intro-container h2 {
+    margin: 0 0 1rem 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #EEEEEE; /* Subtitle: Off-white */
+}
+
+.intro-container p {
+    font-size: 1.1rem;
+    color: #CCCCCC; /* Dimmer text */
+    max-width: 700px;
+    margin: 0 auto; 
+}
+
+/* --- Main Content Layout --- */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #DAA520; /* Accent: Gold */
+    border-bottom: 3px solid #DAA520; /* Accent: Gold */
+    padding-bottom: 10px;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Card Container Layout (Skills & Projects) --- */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem; 
+}
+
+/* --- Generic Card Styling --- */
+.card {
+    background-color: #1E1E1E; /* Card Background: Lighter Dark */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* --- Skill Card Specifics --- */
+.card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    text-align: center;
+    color: #EEEEEE; /* Text: Off-white */
+}
+
+/* --- Project Card Specifics --- */
+.project-card h3 {
+    text-align: left;
+    color: #DAA520; /* Accent: Gold */
+    margin-top: 0;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+    color: #CCCCCC; /* Dimmer text */
+}
+
+.project-card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #DAA520; /* Accent: Gold */
+    color: #111111; /* Text on button: Dark for contrast */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.project-card a:hover {
+    background-color: #B8860B; /* Darker Gold on hover */
+}
+
+/* --- Footer Section --- */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    background-color: #000000; /* True black footer */
+    color: #AAAAAA; /* Dim text for footer */
+}
+
+footer p {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+footer a {
+    color: #DAA520; /* Accent: Gold */
+    text-decoration: none;
+    font-weight: bold;
